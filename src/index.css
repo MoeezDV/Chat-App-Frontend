@@ -1,0 +1,153 @@
+/* General Layout */
+body {
+  background-color: #1a1a1a; 
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Welcome Screen */
+.join_room {
+  background: #2d2d2d;
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  border: 2px solid rgb(36, 236, 5);
+}
+
+.join_room input {
+  height: 40px;
+  width: 300px;
+  border-radius: 8px;
+  border: 2px solid rgb(11, 251, 175);
+  padding: 0 10px;
+}
+
+.join_room button {
+  height: 45px;
+  width: 324px;
+  background-color: rgb(233, 8, 124);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Chat Container */
+.chat_container {
+  height: 600px;
+  width: 450px;
+  background: #2d2d2d;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #444;
+}
+
+.chat_box {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #1e1e1e;
+}
+
+/* --- MESSAGE ALIGNMENT --- */
+
+.message_content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Left Alignment (You) */
+#you { 
+  align-items: flex-start; 
+} 
+
+/* Right Alignment (Other) */
+#other { 
+  align-items: flex-end; 
+} 
+
+/* Bubbles */
+#y {
+  background-color: rgb(225, 249, 16); 
+  padding: 10px 15px;
+  border-radius: 18px 18px 18px 4px; /* Tail bottom-left */
+  color: black;
+  font-weight: bold;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+#b {
+  background-color: rgb(255, 0, 0); 
+  padding: 10px 15px;
+  border-radius: 18px 18px 4px 18px; /* Tail bottom-right */
+  color: white;
+  font-weight: bold;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+/* --- TIME & NAME LOGIC (Side-by-Side) --- */
+
+.msg_detail {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+  font-size: 0.75rem;
+  color: #aaaaaa;
+  white-space: nowrap;
+}
+
+/* Align details with parent bubble position */
+#you .msg_detail {
+  justify-content: flex-start;
+}
+
+#other .msg_detail {
+  justify-content: flex-end;
+}
+
+/* --- INPUT AREA --- */
+
+.chat_body {
+  display: flex;
+  padding: 15px;
+  background: #2d2d2d;
+  gap: 10px;
+}
+
+.chat_body input {
+  flex: 1;
+  height: 40px;
+  border-radius: 20px;
+  padding: 0 15px;
+  border: 1px solid #444;
+  outline: none;
+}
+
+.chat_body button {
+  width: 50px;
+  height: 40px;
+  background-color: rgb(127, 19, 229);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
